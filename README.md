@@ -1,3 +1,5 @@
+# NAME : SABARI K
+# REG NO : 212225060234
 # INSTRUMENTATION-AMPLIFIER
 # AIM:
 To construct and test the CMRR of an instrumentation amplifier using op-amp IC741.
@@ -22,18 +24,26 @@ Vo = RF/R1[1+ 2R’/R][V2-V1]
 # CIRCUIT DIAGRAM :
 <img width="1006" height="688" alt="image" src="https://github.com/user-attachments/assets/2e2a1028-ab0b-48d9-b679-362c29486953" />
 
+<img width="1600" height="1364" alt="image" src="https://github.com/user-attachments/assets/31466432-f63e-47bd-b062-a9d1c2086dd3" />
+
+
 # TABULATION:
 | S.No | V1 (Volts) | V2 (Volts) | Vo = (Rf/R1)[1 + (2R’/R)] (V2 − V1) (Theoretical) | Vo (Practical) |
 |------|------------|------------|---------------------------------------------------|----------------|
-| 1    |            |            |                                                   |                |
-| 2    |            |            |                                                   |                |
-| 3    |            |            |                                                   |                |
+| 1    |     1      |    0.5     |                       2.70                        |     2.63       |
+| 2    |     2      |     1      |                       5.24                        |     5.01       |
+| 3    |     3      |    1.5     |                       8.10                        |     7.60       |
+
+<img width="1600" height="1402" alt="image" src="https://github.com/user-attachments/assets/f7825f15-f0c5-4973-8bd1-aeea3c9e5a8b" />
+
+
 # MODEL GRAPH:
 
 <img width="678" height="334" alt="image" src="https://github.com/user-attachments/assets/137f0429-9132-4da7-8832-c19c000f1db8" />
 
+
 # PRACTICAL GRAPH:
-PASTE UR GRAPH HERE.
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/e17ffa21-6560-40b6-8266-6eaec25d363f" />
 
 # PROCEDURE:
 
@@ -44,6 +54,10 @@ PASTE UR GRAPH HERE.
 5.	By varying the value of RG, measure the output voltage for common mode and differential mode operation. Since RG is selected as constant value, provide different input value of V1 and V2.
 6.	Check the theoretical value with the experimental value.
 7.	The output voltage is obtained in the Multimeter and the input and output voltage waveforms are plotted in a graph sheet.
+
+## SIMULATED OUTPUT 
+<img width="1600" height="848" alt="image" src="https://github.com/user-attachments/assets/f83fdad9-2071-4787-82c6-b97dfeb9c974" />
+
 
   # RESULT:
 Thus an instrumentation amplifier was constructed and  tested using op-amp IC 741.
